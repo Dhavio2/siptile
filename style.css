@@ -1,0 +1,52 @@
+/* ===== RESET ===== */
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Roboto', sans-serif; scroll-behavior: smooth;}
+body { background:#f0f8ff; color:#012d5a; }
+
+/* HEADER */
+header { display:flex; justify-content:space-between; align-items:center; padding:20px 50px; background:linear-gradient(90deg,#0077b6,#00b4d8); color:#fff; position:sticky; top:0; z-index:1000;}
+.logo {font-size:1.8rem; font-weight:700;}
+nav { display:flex; gap:30px; }
+nav a { color:#fff; text-decoration:none; font-weight:500; transition:0.3s;}
+nav a:hover { color:#ffd166;}
+.hamburger { display:none; flex-direction:column; cursor:pointer; gap:5px; }
+.hamburger div { width:25px; height:3px; background:#fff;}
+@media(max-width:768px){nav{display:none; flex-direction:column; position:absolute; top:70px; right:50px; background:rgba(0,0,0,0.8); padding:20px; border-radius:10px;} nav.active{display:flex;} .hamburger{display:flex;}}
+
+/* HERO */
+.hero { display:flex; flex-direction:column; align-items:center; justify-content:center; height:90vh; background:linear-gradient(to bottom,#00b4d8,#90e0ef); text-align:center; position:relative; overflow:hidden;}
+.hero h1 { font-size:3rem; margin-bottom:20px; color:#fff;}
+.hero p { font-size:1.2rem; margin-bottom:30px; color:#ffd166;}
+.hero button { padding:15px 30px; border:none; border-radius:50px; background:#ffd166; color:#012d5a; font-weight:700; font-size:1rem; cursor:pointer; transition:0.3s;}
+.hero button:hover { background:#ffb703;}
+
+/* TAMPA */
+.tampa-container { display:flex; justify-content:center; margin:50px 0;}
+.tampa { width:150px; height:150px; border-radius:50%; background:linear-gradient(145deg,#00b4d8,#0077b6); display:flex; align-items:center; justify-content:center; color:#fff; font-weight:700; font-size:1.2rem; cursor:pointer; transition:0.5s;}
+.tampa.clicked { background:linear-gradient(145deg,#ffd166,#ffb703); transform:scale(1.1);}
+
+/* SEÇÕES */
+section { padding:80px 50px;}
+h2 { font-size:2rem; margin-bottom:20px; color:#0077b6;}
+p, ul { font-size:1rem; margin-bottom:20px;}
+ul li { margin-bottom:10px;}
+
+/* CARDS SABORES */
+.card-container { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px;}
+.card { background:#fff; border-radius:20px; padding:20px; text-align:center; box-shadow:0 8px 20px rgba(0,0,0,0.1); transition:0.4s; overflow:hidden; }
+.card:hover { transform:translateY(-10px); box-shadow:0 15px 25px rgba(0,0,0,0.2); }
+.card img { width:120px; margin-bottom:15px; }
+.card h3 { color:#0077b6; margin-bottom:10px; }
+
+/* NUTRIÇÃO */
+table { width:100%; border-collapse:collapse; margin-top:20px;}
+th, td { border:1px solid #0077b6; padding:10px; text-align:center; }
+
+/* CONTATO FORM */
+form { display:flex; flex-direction:column; gap:15px; max-width:500px; margin:auto;}
+input, textarea { padding:10px; border-radius:10px; border:1px solid #0077b6; }
+button { padding:10px 20px; border:none; border-radius:50px; background:#00b4d8; color:#fff; font-weight:700; cursor:pointer; transition:0.3s;}
+button:hover { background:#0077b6;}
+
+/* FADE-IN */
+.fade { opacity:0; transform:translateY(50px); transition:all 0.8s ease; }
+.fade.show { opacity:1; transform:translateY(0);}
